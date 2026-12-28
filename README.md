@@ -56,9 +56,6 @@ AI-Assisted Software Development
 
 ## Engineering Philosophy
 
-> When you understand the WHY, the WHAT becomes
-> more meaningful.
-
 Technology is a means to solve business problems,
 not the objective itself.
 
