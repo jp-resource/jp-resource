@@ -64,4 +64,4 @@ not the objective itself.
 
 ## Let's Connect
 
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/jaipy/)
+- LinkedIn: [JP Yadav](https://www.linkedin.com/in/jaipy/)
