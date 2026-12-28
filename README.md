@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm JP Yadav
 
-<!--
-**jp-resource/jp-resource** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Technology Leader 
 
-Here are some ideas to get you started:
+I bridge business strategy and technology execution,
+designing scalable solutions that deliver meaningful
+business outcomes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Kuala Lumpur, Malaysia.
+
+## Areas of Expertise
+
+- Solution Architecture & System Design
+- Technical Leadership & Engineering Excellence
+- Cloud Architecture & Application Modernisation
+- Enterprise Integrations
+- AI-Assisted & Spec-Driven Development
+- Technical Discovery & Technology Strategy
+
+## Technology Stack
+
+**Backend**
+PHP, Laravel, Node.js, TypeScript, Python, FastAPI
+
+**Frontend**
+React, Next.js, Vue.js, Tailwind CSS
+
+**Databases & Caching**
+PostgreSQL, MySQL, MongoDB, Redis
+
+**Cloud & Infrastructure**
+AWS, Microsoft Azure, DigitalOcean, Docker, Linux
+
+**Architecture**
+Modular Monoliths, Microservices, Event-Driven
+Architecture, Distributed Systems, REST APIs
+
+**AI & Engineering**
+Generative AI, RAG, LLM Integration,
+AI-Assisted Software Development
+
+## Currently Exploring
+
+- AI-first software engineering
+- Agentic AI and intelligent applications
+- Distributed systems and scalability
+- Enterprise architecture
+- Engineering leadership and technology strategy
+
+## What I Share
+
+- Complex technologies through simple analogies
+- Architecture decisions and engineering trade-offs
+- Software engineering best practices
+- Technology leadership and business outcomes
+
+## Engineering Philosophy
+
+> When you understand the WHY, the WHAT becomes
+> more meaningful.
+
+Technology is a means to solve business problems,
+not the objective itself.
+
+## Let's Connect
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/jaipy/)
